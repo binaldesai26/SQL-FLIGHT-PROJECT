@@ -91,19 +91,6 @@ Who spent the most total money within each loyalty tier (Gold, Silver, Platinum,
 
 ---
 
-## ⚠️ Common Mistakes Corrected
-
-| Question | Bug | Fix |
-|---|---|---|
-| Q3 | `WHERE Name = 'INDIGO'` — case mismatch | Changed to `'IndiGo'` to match stored data |
-| Q4 | Redundant `DISTINCT` inside a `GROUP BY` CTE | Removed; `GROUP BY` already deduplicates |
-| Q5 | `GROUP BY` with no aggregation silently drops rows | Removed `GROUP BY`; added `FlightID` to SELECT |
-| Q6 | `MIN(FORMAT(...))` takes string-sort min, not date-sort min | Moved `FORMAT` outside: `FORMAT(MIN(...), ...)` |
-| Q7 | Partitioned by Airline + Route instead of Route only | Partition by route columns only for a true per-route result |
-| Q8 | Ranked on single ticket `Price` instead of total spend | Used `SUM(Price)` per passenger before ranking |
-
----
-
 ## 🚀 How to Run
 
 1. Open **SQL Server Management Studio (SSMS)** or **Azure Data Studio**.
@@ -133,9 +120,9 @@ sql-flight-project/
 
 ## 👤 Author
 
-**[Your Name]**  
-Aspiring Data Analyst | SQL · Excel · Power BI  
-[LinkedIn](https://linkedin.com/in/your-profile) · [GitHub](https://github.com/your-username)
+**[Binal Desai]**  
+Data Analyst | SQL · Excel · Power BI  
+[LinkedIn](https://www.linkedin.com/in/binalkdesai/) · [GitHub](https://github.com/binaldesai26/)
 
 ---
 
